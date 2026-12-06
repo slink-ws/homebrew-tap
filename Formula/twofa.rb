@@ -1,20 +1,20 @@
 class Twofa < Formula
   desc "TOTP two-factor authentication CLI"
   homepage "https://github.com/mvkvl/2fa"
-  version "0.1.0.2"
+  version "0.1.0.4"
   license "MIT"
 
   depends_on macos: ">= :monterey"
 
   on_macos do
     on_arm do
-      url "https://tap.slink.ws/2fa/2fa-0.1.0.2-darwin-arm64.tar.gz"
-      sha256 "e3cd786151986701cbd7aa6b66a5e9b8423289d314e14861ce4095ddbb64315f"
+      url "https://tap.slink.ws/2fa/2fa-0.1.0.4-darwin-arm64.tar.gz"
+      sha256 "a68e7f2074f498b8db21b2442c795b42a4625027d777e67306f62780d3dc1ce5"
     end
 
     on_intel do
-      url "https://tap.slink.ws/2fa/2fa-0.1.0.2-darwin-amd64.tar.gz"
-      sha256 "75bd4ec42808b8f65e75c37a9d47a068c2d32a531baabc31247b5ce4d48cbe47"
+      url "https://tap.slink.ws/2fa/2fa-0.1.0.4-darwin-amd64.tar.gz"
+      sha256 "87158c3057da752483ecf8ff1db74c2f7ab51de86790a0e046c51664465bcadd"
     end
   end
 
