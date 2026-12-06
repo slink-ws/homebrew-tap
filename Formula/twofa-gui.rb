@@ -1,20 +1,20 @@
 class TwofaGui < Formula
   desc "TOTP two-factor authentication GUI"
   homepage "https://github.com/mvkvl/2fa"
-  version "0.1.0.4"
+  version "0.1.1"
   license "MIT"
 
   depends_on macos: ">= :monterey"
 
   on_macos do
     on_arm do
-      url "https://tap.slink.ws/2fa/2fa-gui-0.1.0.4-darwin-arm64.tar.gz"
-      sha256 "28640ce1f782c58c70e98da7f4bc051dfb05c160ae1e53436bd97ccef5479e68"
+      url "https://tap.slink.ws/2fa/2fa-gui-0.1.1-darwin-arm64.tar.gz"
+      sha256 "dcf9ce35648d6e9e0ba81f06202c8c8d2ac2841278e6c5d029381735499326e4"
     end
 
     on_intel do
-      url "https://tap.slink.ws/2fa/2fa-gui-0.1.0.4-darwin-amd64.tar.gz"
-      sha256 "d9f97a644aeac0dea5b8ebbd0bc5f36f6605121d2e3403059f9988b24afeaa61"
+      url "https://tap.slink.ws/2fa/2fa-gui-0.1.1-darwin-amd64.tar.gz"
+      sha256 "de9941a6f69bf9a794b2f1c20b85956835a393bca97b27a53afb059da2e25e21"
     end
   end
 
